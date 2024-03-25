@@ -1,1 +1,1 @@
-# Admin API Endpoints
+# /admin Endpoints
