@@ -1,1 +1,1 @@
-# /admin Endpoints
+ /admin Endpoints
