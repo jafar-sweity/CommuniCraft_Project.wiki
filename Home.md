@@ -35,7 +35,7 @@ artisans, promoting local businesses and knowledge sharing.
 - **External API Integration:** Utilized to enhance functionality and supplement data collection.
 - **Testing:** Guaranteeing a robust and stable platform for crafting project management.
 - **Docker:** Simplifies software deployment by packaging applications into portable containers, .
-
+- **Logger:** Implementing a logger for endpoints enhances system monitoring and facilitates efficient debugging.
 ## Technologies Used
 
 - **Node.js:** Backend development platform.
