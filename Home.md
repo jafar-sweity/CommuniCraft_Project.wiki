@@ -36,6 +36,7 @@ artisans, promoting local businesses and knowledge sharing.
 - **Testing:** Guaranteeing a robust and stable platform for crafting project management.
 - **Docker:** Simplifies software deployment by packaging applications into portable containers, .
 - **Logger:** Implementing a logger for endpoints enhances system monitoring and facilitates efficient debugging.
+
 ## Technologies Used
 
 - **Node.js:** Backend development platform.
@@ -43,7 +44,7 @@ artisans, promoting local businesses and knowledge sharing.
 - **MySQL:** Database.
 - **Postman:** API building and documentation tool.
 - **Git:** Version control system.
-
+- **Winston:** logging library for Node.js
 ## API Documentation
 
 The API is fully documented using Postman. Access the documentation [here] ([link](https://documenter.getpostman.com/view/24747664/2sA35D4Nsw)).
